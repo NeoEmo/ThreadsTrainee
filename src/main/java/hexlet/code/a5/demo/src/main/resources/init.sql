@@ -1,0 +1,7 @@
+CREATE TABLE IF NOT EXISTS articles (
+	id BIGINT PRIMARY KEY GENERATED ALWAYS AS IDENTITY,
+	name VARCHAR(255) UNIQUE NOT NULL,
+	slug VARCHAR(255) UNIQUE NOT NULL
+);
+
+INSERT INTO articles (name, slug) VALUES('Test Article', 'test_article');
